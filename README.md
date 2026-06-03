@@ -105,4 +105,4 @@ Skills are WorkBuddy-compatible instruction packs. To contribute:
 
 ## Author
 
-Created by [@qidongyin](https://github.com/qidongyin)
+Created by [@yinqd3](https://github.com/yinqd3)
